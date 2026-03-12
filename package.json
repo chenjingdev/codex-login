@@ -1,0 +1,23 @@
+{
+  "name": "openclaw-codex-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "login": "tsx src/login.ts",
+    "chat": "tsx src/chat.ts",
+    "bot": "tsx src/chat.ts --auto-login",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@mariozechner/pi-ai": "^0.54.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.10",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
